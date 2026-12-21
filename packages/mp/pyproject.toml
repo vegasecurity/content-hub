@@ -31,7 +31,7 @@ classifiers = [
 ]
 dependencies = [
     "libcst>=1.8.2",
-    "pip>=25.1.1",
+    "pip>=26.2",
     "Pillow>=13.0.0",
     "pydantic>=2.11.7",
     "pyyaml>=6.0.2",
@@ -60,7 +60,7 @@ dependencies = [
 dev = [
     "hypothesis>=6.147.0",
     "pyrefly>=1.1.1",
-    "pytest>=9.0.3",
+    "pytest>=9.2.0",
     "pytest-cov>=6.2.1",
     "pytest-json-report>=1.5.0",
     "pytest-xdist>=3.7.0",
